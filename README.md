@@ -596,4 +596,4 @@ Antes de hacer push a un repo publico:
 - No subas `.env.local`, backups `.backup`, dumps `.sql`, capturas con llaves ni archivos de Supabase descargados.
 - Revisa que los workflows usen `environment: Production` si dependen de environment secrets.
 
-<!-- repository-activity: 2026-12-02T11:49:43Z -->
+<!-- repository-activity: 2026-12-16T06:35:00Z -->
